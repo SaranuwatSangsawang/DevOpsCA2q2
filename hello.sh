@@ -1,1 +1,1 @@
-echo ca2 bash CI s/w from Pearse and test again from Saranuwat
+echo ca2 bash CI s/w from Pearse and test again from Saranuwat Sangsawang
