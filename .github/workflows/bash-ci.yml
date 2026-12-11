@@ -2,7 +2,7 @@ name: devops ca2  Q2
 
 on:
   push:
-    branches: [ main, BASH-CI ]
+    branches: [ main , BASH-CI ]
     paths:
           - '**.sh' 
 
